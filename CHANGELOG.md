@@ -4,6 +4,13 @@ This file records changes that affect newly generated applications and the work 
 them in existing applications. GitHub template repositories do not update their consumers
 automatically.
 
+## 1.0.3 - 2026-11-29
+
+- Aligned the app with the newest Expo SDK 57 patches (Expo 57.0.34, Expo Router 57.0.32, and the
+  matching Expo Constants, Dev Client, Splash Screen, Updates and Metro runtime patches), so
+  `expo-doctor` passes again. Existing apps can adopt this with `npx expo install --fix` in
+  `apps/mobile-app`.
+
 ## 1.0.2 - 2026-11-12
 
 - Aligned the app and shared UI with the newest Expo SDK 57 patches (Expo 57.0.33, Expo Router
